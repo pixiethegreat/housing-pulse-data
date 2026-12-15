@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-15",
   "riksbank": {
     "rate": 2.0,
-    "date": "2026-12-07",
+    "date": "2026-12-14",
     "previous_rate": 2.0,
     "direction": "unchanged",
     "next_meeting": "16 december 2026"
@@ -10,90 +10,90 @@
   "booli": {
     "apartments": {
       "Storstockholm": {
-        "1_month": "0.1%",
-        "3_months": "3.3%",
-        "12_months": "6.7%",
+        "1_month": "0.2%",
+        "3_months": "3.6%",
+        "12_months": "6.8%",
         "ytd": "8.4%",
-        "since_peak": "-0.4%"
+        "since_peak": "-0.3%"
       },
       "Storgöteborg": {
-        "1_month": "-0.5%",
-        "3_months": "-1.1%",
-        "12_months": "2.3%",
-        "ytd": "1.9%",
-        "since_peak": "-9.4%"
+        "1_month": "-1%",
+        "3_months": "-1.5%",
+        "12_months": "1.8%",
+        "ytd": "1.5%",
+        "since_peak": "-9.7%"
       },
       "Stormalmö": {
-        "1_month": "0.3%",
-        "3_months": "0.7%",
-        "12_months": "2.4%",
-        "ytd": "2.3%",
-        "since_peak": "-6%"
+        "1_month": "1.5%",
+        "3_months": "1.7%",
+        "12_months": "3.1%",
+        "ytd": "3.2%",
+        "since_peak": "-5.3%"
       },
       "Norra Sverige": {
         "1_month": "-3.2%",
-        "3_months": "-2.2%",
-        "12_months": "1.8%",
-        "ytd": "2.6%",
-        "since_peak": "-10.8%"
+        "3_months": "-1.7%",
+        "12_months": "2.2%",
+        "ytd": "2.9%",
+        "since_peak": "-10.5%"
       },
       "Mellersta Sverige": {
-        "1_month": "0.3%",
-        "3_months": "0.2%",
-        "12_months": "4.1%",
-        "ytd": "4.4%",
-        "since_peak": "-11.2%"
+        "1_month": "0.5%",
+        "3_months": "0.6%",
+        "12_months": "4.3%",
+        "ytd": "4.6%",
+        "since_peak": "-11%"
       },
       "Södra Sverige": {
-        "1_month": "-1.9%",
-        "3_months": "-1.5%",
-        "12_months": "-0.2%",
-        "ytd": "0.2%",
-        "since_peak": "-13.9%"
+        "1_month": "-1.2%",
+        "3_months": "-1.2%",
+        "12_months": "0.2%",
+        "ytd": "0.5%",
+        "since_peak": "-13.6%"
       }
     },
     "houses": {
       "Storstockholm": {
-        "1_month": "0.2%",
-        "3_months": "0.9%",
+        "1_month": "0.1%",
+        "3_months": "0.8%",
         "12_months": "2.5%",
         "ytd": "4.6%",
         "since_peak": "-8.8%"
       },
       "Storgöteborg": {
-        "1_month": "-0.7%",
-        "3_months": "0.5%",
-        "12_months": "2.6%",
-        "ytd": "2.7%",
-        "since_peak": "-8.9%"
+        "1_month": "-0.6%",
+        "3_months": "0.6%",
+        "12_months": "2.4%",
+        "ytd": "2.6%",
+        "since_peak": "-9%"
       },
       "Stormalmö": {
-        "1_month": "-1.6%",
-        "3_months": "0.1%",
+        "1_month": "-1.8%",
+        "3_months": "0.5%",
         "12_months": "4.4%",
         "ytd": "5.8%",
-        "since_peak": "-4.6%"
+        "since_peak": "-4.4%"
       },
       "Norra Sverige": {
-        "1_month": "0.1%",
-        "3_months": "-0.2%",
-        "12_months": "8.8%",
-        "ytd": "8.3%",
-        "since_peak": "-7.8%"
+        "1_month": "0.5%",
+        "3_months": "0.4%",
+        "12_months": "8.9%",
+        "ytd": "8.4%",
+        "since_peak": "-7.7%"
       },
       "Mellersta Sverige": {
-        "1_month": "-1.5%",
-        "3_months": "-1.5%",
-        "12_months": "1.6%",
-        "ytd": "3.4%",
-        "since_peak": "-15.4%"
+        "1_month": "-1.4%",
+        "3_months": "-1%",
+        "12_months": "1.9%",
+        "ytd": "3.7%",
+        "since_peak": "-15.1%"
       },
       "Södra Sverige": {
-        "1_month": "0%",
-        "3_months": "-2%",
-        "12_months": "2.9%",
-        "ytd": "3.1%",
-        "since_peak": "-9.4%"
+        "1_month": "0.3%",
+        "3_months": "-1.8%",
+        "12_months": "3%",
+        "ytd": "3.3%",
+        "since_peak": "-9.3%"
       }
     }
   },
@@ -101,7 +101,7 @@
     "Stabelo": "2,90 %",
     "Landshypotek Bank": "3,34 %",
     "SBAB": "3,37 %",
-    "Hypoteket": "3,41 %",
+    "Hypoteket": "3,51 %",
     "JAK Medlemsbank": "3,58 %",
     "ICA Banken": "3,73 %",
     "Skandia": "3,80 %",
@@ -112,18 +112,5 @@
     "Länsförsäkringar": "4,19 %",
     "Ålandsbanken": "4,25 %"
   },
-  "news": [
-    {
-      "source": "DI",
-      "title": "Inflationsförväntningarna sjunker i USA",
-      "url": "https://www.di.se/live/inflationsforvantningarna-sjunker-i-usa-ryYBP/",
-      "date": "Mon, 07 Dec 2026"
-    },
-    {
-      "source": "DI",
-      "title": "Iran: Khamenei avvisar samtal om kärnavtal",
-      "url": "https://www.di.se/nyheter/iran-khamenei-avvisar-samtal-om-karnavtal/",
-      "date": "Mon, 07 Dec 2026"
-    }
-  ]
+  "news": []
 }
